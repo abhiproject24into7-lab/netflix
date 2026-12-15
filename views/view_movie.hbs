@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{movie.title}} | Netflix</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="/movies/" class="logo">NETFLIX</a>
+
+            <div class="nav-links">
+                <a href="/movies/">Home</a>
+                <a href="/movies/movie">Movies</a>
+                <a href="/movies/add-movie">Add Movie</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Single Movie Details -->
+    <section class="movies-section">
+
+        <div class="movie-card">
+            {{#if movie.trailer}}
+                <iframe
+                    class="movie-details-trailer"
+                    src="https://www.youtube-nocookie.com/embed/{{movie.trailer}}"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    title="{{movie.title}}"
+                    allowfullscreen>
+                </iframe>
+            {{/if}}
+
+            <div class="movie-info">
+
+                <h1>{{movie.title}}</h1>
+
+                <p><strong>Genre:</strong> {{movie.genre}}</p>
+
+                <p><strong>Release Year:</strong> {{movie.year}}</p>
+
+                <p class="description">
+                    {{movie.description}}
+                </p>
+
+                <p class="rating">
+                    ⭐ {{movie.rating}} / 10
+                </p>
+
+                <a href="/movies/movie" class="btn">
+                    Back to Movies
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

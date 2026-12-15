@@ -1,0 +1,181 @@
+{{!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Movie | Netflix</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="/" class="logo">NETFLIX</a>
+
+            <div class="nav-links">
+                <a href="/movies/">Home</a>
+                <a href="/movies/movie">Movies</a>
+                <a href="/movies/add-movie">Add Movie</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Add Movie Form -->
+    <section class="form-section">
+
+        <h1>Add a Movie</h1>
+        <p class="form-subtitle">Enter the movie details below.</p>
+
+        <form method="POST" action="/movies/add-movie" enctype="multipart/form-data">
+
+            <label>Movie Title</label>
+            <input
+                type="text"
+                name="title"
+                placeholder="Enter movie title"
+                required
+            >
+
+            <label>Genre</label>
+            <input
+                type="text"
+                name="genre"
+                placeholder="Enter genre"
+            >
+
+            <label>Release Year</label>
+            <input
+                type="number"
+                name="year"
+                placeholder="Enter release year"
+            >
+
+            <label>Description</label>
+            <textarea
+                name="description"
+                placeholder="Enter movie description"
+            ></textarea>
+
+            <label>Poster Image URL</label>
+            <input
+                type="file"
+                name="image"
+                placeholder="Enter image URL"
+            >
+
+            <label>Rating</label>
+            <input
+                type="number"
+                name="rating"
+                placeholder="Enter rating (0-10)"
+                step="0.1"
+                min="0"
+                max="10"
+            >
+
+            <button type="submit">Add Movie</button>
+
+        </form>
+
+    </section>
+
+</body>
+</html> --}}
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Movie | Netflix</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="/" class="logo">NETFLIX</a>
+
+            <div class="nav-links">
+                <a href="/movies/">Home</a>
+                <a href="/movies/movie">Movies</a>
+                <a href="/movies/add-movie">Add Movie</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Add Movie Form -->
+    <section class="form-section">
+
+        <h1>Add a Movie</h1>
+        <p class="form-subtitle">Enter the movie details below.</p>
+
+        <form method="POST" action="/movies/add-movie" enctype="multipart/form-data">
+
+            <label>Movie Title</label>
+            <input
+                type="text"
+                name="title"
+                placeholder="Enter movie title"
+                required
+            >
+
+            <label>Genre</label>
+            <input
+                type="text"
+                name="genre"
+                placeholder="Enter genre"
+            >
+
+            <label>Release Year</label>
+            <input
+                type="number"
+                name="year"
+                placeholder="Enter release year"
+            >
+
+            <label>Description</label>
+            <textarea
+                name="description"
+                placeholder="Enter movie description"
+            ></textarea>
+
+            <label>Poster Image</label>
+            <input
+                type="file"
+                name="image"
+                accept="image/*"
+            >
+
+            <label>YouTube Trailer URL</label>
+            <input
+                type="text"
+                name="trailer"
+                placeholder="Paste YouTube trailer URL id"
+            >
+
+            <label>Rating</label>
+            <input
+                type="number"
+                name="rating"
+                placeholder="Enter rating (0-10)"
+                step="0.1"
+                min="0"
+                max="10"
+            >
+
+            <button type="submit">Add Movie</button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+{{!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies | Netflix</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="/movies/" class="logo">NETFLIX</a>
+
+            <div class="nav-links">
+                <a href="/movies/">Home</a>
+                <a href="/movies/movie">Movies</a>
+                <a href="/movies/add-movie">Add Movie</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Movie Listing -->
+    <section class="movies-section">
+
+        <h1>Explore Movies</h1>
+        <p class="section-subtitle">
+            Discover your favourite movies.
+        </p>
+
+        <div class="movie-container">
+
+            {{#each data}}
+
+                <div class="movie-card">
+
+                    {{#if image}}
+                    <img src="/{{image}}" alt="{{title}}">
+                    {{/if}}
+                    <div class="movie-info">
+
+                        <h2>{{title}}</h2>
+
+                        <p><strong>Genre:</strong> {{genre}}</p>
+
+                        <p><strong>Year:</strong> {{year}}</p>
+
+                        <p class="description">
+                            {{description}}
+                        </p>
+
+                        <p class="rating">
+                            ⭐ {{rating}} / 10
+                        </p>
+
+                    </div>
+
+                </div>
+
+            {{else}}
+
+                <p class="empty-message">
+                    No movies available. Add your first movie!
+                </p>
+
+            {{/each}}
+
+        </div>
+
+    </section>
+
+</body>
+</html> --}}
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies | Netflix</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="/movies/" class="logo">NETFLIX</a>
+
+            <div class="nav-links">
+                <a href="/movies/">Home</a>
+                <a href="/movies/movie">Movies</a>
+                <a href="/movies/add-movie">Add Movie</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Movie Listing -->
+    <section class="movies-section">
+
+        <h1>Explore Movies</h1>
+        <p class="section-subtitle">
+            Discover your favourite movies.
+        </p>
+
+        <div class="movie-container">
+
+            {{#each data}}
+
+                <div class="movie-card">
+
+                    {{#if image}}
+                    <img src="/{{image}}" alt="{{title}}">
+                    {{/if}}
+
+                    <div class="movie-info">
+
+                        <h2>{{title}}</h2>
+
+                        <p><strong>Genre:</strong> {{genre}}</p>
+
+                        <p><strong>Year:</strong> {{year}}</p>
+
+                        <p class="description">
+                            {{description}}
+                        </p>
+
+                        <p class="rating">
+                            ⭐ {{rating}} / 10
+                        </p>
+
+                        <a href="/movies/get_one/{{_id}}" class="btn">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            {{else}}
+
+                <p class="empty-message">
+                    No movies available. Add your first movie!
+                </p>
+
+            {{/each}}
+
+        </div>
+
+    </section>
+
+</body>
+</html>
